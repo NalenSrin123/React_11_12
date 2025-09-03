@@ -1,0 +1,13 @@
+footer {
+    width: 100%;
+    padding: 20px;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 7px;
+    span {
+        font-size: 18px;
+        color: #fff;
+    }
+}
