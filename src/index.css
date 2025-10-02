@@ -1,0 +1,8 @@
+@import "tailwindcss";
+.two-line {
+  display: -webkit-box;       /* Needed for WebKit-based browsers */
+  -webkit-line-clamp: 2;      /* Number of lines to show */
+  -webkit-box-orient: vertical;
+  overflow: hidden;           /* Hide overflow */
+  text-overflow: ellipsis;    /* Show … at the end */
+}
